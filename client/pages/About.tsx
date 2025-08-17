@@ -222,7 +222,7 @@ export function About() {
               <img
                 src="/assets/images/about-hero.jpg"
                 alt="Professional legal team"
-                className="w-full max-w-lg rounded-lg shadow-lg"
+                className="w-full max-w-lg rounded-lg shadow-lg img-hero-corrected"
               />
             </div>
           </div>
@@ -237,7 +237,7 @@ export function About() {
               <img
                 src="/assets/images/firm-overview.jpg"
                 alt="Law firm overview"
-                className="w-full rounded-lg shadow-lg"
+                className="w-full rounded-lg shadow-lg img-office-corrected"
               />
             </div>
             <div className="order-1 lg:order-2">
@@ -359,7 +359,7 @@ export function About() {
                 <img
                   src={member.image}
                   alt={member.name}
-                  className="w-full h-64 object-cover"
+                  className="w-full h-64 object-cover img-team-corrected"
                 />
                 <div className="p-6">
                   <h3 className="text-xl font-montserrat font-bold text-lawfirm-dark-blue mb-2">
@@ -391,6 +391,7 @@ export function About() {
       {/* Timeline */}
       <section
         className="bg-lawfirm-light-gray py-20"
+        className="img-background-corrected"
         style={{
           backgroundImage: "url('/assets/images/timeline-bg.jpg')",
           backgroundSize: "cover",
