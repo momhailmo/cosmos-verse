@@ -170,7 +170,7 @@ export function Home() {
     <div className="min-h-screen bg-lawfirm-dark-blue">
       {/* Enhanced Hero Section with Parallax Effect */}
       <section
-        className="relative min-h-screen flex items-center bg-cover bg-center bg-no-repeat bg-fixed"
+        className="relative min-h-screen flex items-center bg-cover bg-center bg-no-repeat bg-fixed img-background-corrected"
         style={{
           backgroundImage:
             "linear-gradient(135deg, rgba(0, 3, 73, 0.9) 0%, rgba(12, 27, 99, 0.8) 50%, rgba(0, 3, 73, 0.9) 100%), url('/assets/images/hero-background.jpg')",
@@ -300,11 +300,7 @@ export function Home() {
                   <img
                     src="/assets/images/lawyer-team.jpg"
                     alt="Our professional legal team"
-                    className="w-full rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-500 filter contrast-110"
-                    style={{
-                      filter:
-                        "sepia(5%) saturate(110%) hue-rotate(200deg) brightness(1.05)",
-                    }}
+                    className="w-full rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-500 img-hero-corrected"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-lawfirm-gold/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
