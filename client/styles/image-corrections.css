@@ -159,12 +159,108 @@
 }
 
 .img-cool-corrected {
-  filter: 
+  filter:
     contrast(1.18)
     saturate(1.22)
     brightness(1.04)
     hue-rotate(-2deg)      /* Cool correction for overly warm images */
     sepia(0.02)            /* Minimal warmth */
+    blur(0px)
+    opacity(0.98);
+}
+
+/* Advanced corrections for severely faded vintage photos */
+.img-vintage-restored {
+  filter:
+    contrast(1.45)         /* Strong contrast for old photos */
+    saturate(1.6)          /* Heavy saturation restoration */
+    brightness(1.15)       /* Significant brightness boost */
+    hue-rotate(6deg)       /* Warm restoration */
+    sepia(0.15)            /* Notable warmth for life */
+    blur(0px)
+    opacity(0.95);
+}
+
+/* Portrait-specific corrections for headshots */
+.img-portrait-enhanced {
+  filter:
+    contrast(1.08)         /* Gentle contrast for flattering portraits */
+    saturate(1.12)         /* Natural skin saturation */
+    brightness(1.08)       /* Flattering brightness */
+    hue-rotate(2deg)       /* Warm skin tones */
+    sepia(0.04)            /* Subtle warmth */
+    blur(0px)
+    opacity(0.99);
+}
+
+/* Landscape and architecture corrections */
+.img-architecture-enhanced {
+  filter:
+    contrast(1.28)         /* Strong architectural definition */
+    saturate(1.18)         /* Rich environmental colors */
+    brightness(1.03)       /* Clear architectural details */
+    hue-rotate(0deg)       /* Neutral architectural tones */
+    sepia(0.01)            /* Minimal warmth */
+    blur(0px)
+    opacity(0.98);
+}
+
+/* Group photo corrections */
+.img-group-enhanced {
+  filter:
+    contrast(1.16)         /* Balanced contrast for multiple people */
+    saturate(1.2)          /* Good color for all skin tones */
+    brightness(1.06)       /* Even lighting for groups */
+    hue-rotate(1.5deg)     /* Balanced warm tones */
+    sepia(0.035)           /* Moderate warmth */
+    blur(0px)
+    opacity(0.98);
+}
+
+/* Document and text image corrections */
+.img-document-enhanced {
+  filter:
+    contrast(1.4)          /* High contrast for text clarity */
+    saturate(0.9)          /* Reduced saturation for text focus */
+    brightness(1.1)        /* Bright for readability */
+    hue-rotate(0deg)       /* Neutral for documents */
+    sepia(0)               /* No warmth for documents */
+    blur(0px)
+    opacity(1);
+}
+
+/* Event and celebration photo corrections */
+.img-event-enhanced {
+  filter:
+    contrast(1.22)         /* Vibrant event energy */
+    saturate(1.35)         /* Celebratory color boost */
+    brightness(1.08)       /* Bright and festive */
+    hue-rotate(3deg)       /* Warm celebration feel */
+    sepia(0.08)            /* Warm event atmosphere */
+    blur(0px)
+    opacity(0.97);
+}
+
+/* Dark/low-light photo corrections */
+.img-lowlight-enhanced {
+  filter:
+    contrast(1.3)          /* Strong contrast for dark images */
+    saturate(1.4)          /* Color restoration in dark areas */
+    brightness(1.2)        /* Significant brightness boost */
+    hue-rotate(4deg)       /* Warmth to counter cold darkness */
+    sepia(0.1)             /* Warmth for mood */
+    blur(0px)
+    opacity(0.96);
+}
+
+/* Outdoor/natural lighting corrections */
+.img-outdoor-enhanced {
+  filter:
+    contrast(1.14)         /* Natural outdoor contrast */
+    saturate(1.25)         /* Vibrant natural colors */
+    brightness(1.04)       /* Natural lighting */
+    hue-rotate(1deg)       /* Slight warmth */
+    sepia(0.02)            /* Minimal natural warmth */
     blur(0px)
     opacity(0.98);
 }
