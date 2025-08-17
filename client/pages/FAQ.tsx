@@ -178,7 +178,7 @@ export function FAQ() {
               <img
                 src="/assets/images/faq-hero.jpg"
                 alt="FAQ and legal questions"
-                className="w-full max-w-lg rounded-lg shadow-lg"
+                className="w-full max-w-lg rounded-lg shadow-lg img-content-corrected"
               />
             </div>
           </div>
