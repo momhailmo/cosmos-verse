@@ -3,6 +3,16 @@ import { Link } from "react-router-dom";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
+import {
+  PhoneIcon,
+  EmailIcon,
+  LocationIcon,
+  ClockIcon,
+  LinkedInIcon,
+  FacebookIcon,
+  InstagramIcon,
+  TwitterIcon,
+} from "@/components/Icons";
 
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -45,7 +55,7 @@ export function Contact() {
 
   const contactInfo = [
     {
-      icon: "/assets/icons/contact/phone.svg",
+      IconComponent: PhoneIcon,
       title: "Phone Numbers",
       details: [
         {
@@ -61,7 +71,7 @@ export function Contact() {
       ],
     },
     {
-      icon: "/assets/icons/contact/email.svg",
+      IconComponent: EmailIcon,
       title: "Email Address",
       details: [
         {
@@ -77,7 +87,7 @@ export function Contact() {
       ],
     },
     {
-      icon: "/assets/icons/contact/location.svg",
+      IconComponent: LocationIcon,
       title: "Office Address",
       details: [
         { label: "Address", value: "123 Legal Street, Suite 500", link: null },
@@ -90,7 +100,7 @@ export function Contact() {
       ],
     },
     {
-      icon: "/assets/icons/contact/clock.svg",
+      IconComponent: ClockIcon,
       title: "Office Hours",
       details: [
         { label: "Monday - Friday", value: "8:00 AM - 6:00 PM", link: null },
@@ -101,10 +111,10 @@ export function Contact() {
   ];
 
   const socialLinks = [
-    { icon: "/assets/icons/social/linkedin.svg", name: "LinkedIn", url: "#" },
-    { icon: "/assets/icons/social/facebook.svg", name: "Facebook", url: "#" },
-    { icon: "/assets/icons/social/instagram.svg", name: "Instagram", url: "#" },
-    { icon: "/assets/icons/social/twitter.svg", name: "Twitter", url: "#" },
+    { IconComponent: LinkedInIcon, name: "LinkedIn", url: "#" },
+    { IconComponent: FacebookIcon, name: "Facebook", url: "#" },
+    { IconComponent: InstagramIcon, name: "Instagram", url: "#" },
+    { IconComponent: TwitterIcon, name: "Twitter", url: "#" },
   ];
 
   return (
@@ -347,11 +357,7 @@ export function Contact() {
                   >
                     <div className="flex items-start space-x-4">
                       <div className="w-12 h-12 bg-lawfirm-gold rounded-lg flex items-center justify-center flex-shrink-0">
-                        <img
-                          src={info.icon}
-                          alt={info.title}
-                          className="w-6 h-6"
-                        />
+                        <info.IconComponent className="w-6 h-6 text-white" />
                       </div>
                       <div className="flex-1">
                         <h3 className="text-xl font-montserrat font-bold text-lawfirm-dark-blue mb-3">
@@ -417,11 +423,7 @@ export function Contact() {
                 <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
                   <div className="text-center text-white">
                     <div className="w-16 h-16 mx-auto mb-4 bg-lawfirm-gold rounded-full flex items-center justify-center">
-                      <img
-                        src="/assets/icons/contact/location.svg"
-                        alt="Location"
-                        className="w-8 h-8"
-                      />
+                      <LocationIcon className="w-8 h-8 text-white" />
                     </div>
                     <p className="text-lg font-roboto">
                       Interactive Map Coming Soon
@@ -516,11 +518,7 @@ export function Contact() {
                   className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-lg hover:bg-lawfirm-gold hover:shadow-xl transition-all duration-300 transform hover:scale-110"
                   aria-label={social.name}
                 >
-                  <img
-                    src={social.icon}
-                    alt={social.name}
-                    className="w-6 h-6"
-                  />
+                  <social.IconComponent className="w-6 h-6 text-lawfirm-dark-navy" />
                 </a>
               ))}
             </div>
