@@ -1,4 +1,21 @@
 import { Link } from "react-router-dom";
+import {
+  MissionIcon,
+  VisionIcon,
+  ValuesIcon,
+  ExperienceIcon,
+  ResponsivenessIcon,
+  ConfidentialityIcon,
+  ResultsIcon,
+  PersonalizedIcon,
+  TransparentIcon,
+  BarAssociationIcon,
+  ISOIcon,
+  LegalExcellenceIcon,
+  ChambersIcon,
+  MilestoneIcon,
+  QuoteIcon,
+} from "@/components/Icons";
 
 export function About() {
   const stats = [
@@ -10,21 +27,21 @@ export function About() {
 
   const values = [
     {
-      icon: "/assets/icons/values/mission.svg",
+      IconComponent: MissionIcon,
       title: "Mission",
       description:
         "To provide exceptional legal representation with unwavering commitment to justice, integrity, and client success.",
       background: "bg-white",
     },
     {
-      icon: "/assets/icons/values/vision.svg",
+      IconComponent: VisionIcon,
       title: "Vision",
       description:
         "To be the most trusted and respected law firm, setting the standard for excellence in legal services and client care.",
       background: "bg-lawfirm-light-gray",
     },
     {
-      icon: "/assets/icons/values/values.svg",
+      IconComponent: ValuesIcon,
       title: "Values",
       description:
         "Integrity, excellence, dedication, and client-focused service guide everything we do in pursuit of justice.",
@@ -34,36 +51,36 @@ export function About() {
 
   const differentiators = [
     {
-      icon: "/assets/icons/diff/experience.svg",
+      IconComponent: ExperienceIcon,
       title: "Proven Experience",
       description:
         "Over 25 years of successful legal practice across multiple jurisdictions.",
     },
     {
-      icon: "/assets/icons/diff/responsiveness.svg",
+      IconComponent: ResponsivenessIcon,
       title: "24/7 Responsiveness",
       description:
         "Always available when you need us most, with rapid response times.",
     },
     {
-      icon: "/assets/icons/diff/confidentiality.svg",
+      IconComponent: ConfidentialityIcon,
       title: "Complete Confidentiality",
       description:
         "Your privacy and sensitive information are our highest priority.",
     },
     {
-      icon: "/assets/icons/diff/results.svg",
+      IconComponent: ResultsIcon,
       title: "Proven Results",
       description: "Track record of successful outcomes and satisfied clients.",
     },
     {
-      icon: "/assets/icons/diff/personalized.svg",
+      IconComponent: PersonalizedIcon,
       title: "Personalized Service",
       description:
         "Tailored legal strategies designed specifically for your unique situation.",
     },
     {
-      icon: "/assets/icons/diff/transparent.svg",
+      IconComponent: TransparentIcon,
       title: "Transparent Pricing",
       description: "Clear, upfront pricing with no hidden fees or surprises.",
     },
@@ -156,10 +173,10 @@ export function About() {
   ];
 
   const accreditations = [
-    "/assets/icons/accreditations/bar-association.svg",
-    "/assets/icons/accreditations/iso.svg",
-    "/assets/icons/accreditations/legal-excellence.svg",
-    "/assets/icons/accreditations/chambers.svg",
+    BarAssociationIcon,
+    ISOIcon,
+    LegalExcellenceIcon,
+    ChambersIcon,
   ];
 
   return (
@@ -272,11 +289,7 @@ export function About() {
                 className={`${value.background} p-8 rounded-lg shadow-lg text-center`}
               >
                 <div className="w-16 h-16 mx-auto mb-6">
-                  <img
-                    src={value.icon}
-                    alt={`${value.title} icon`}
-                    className="w-full h-full"
-                  />
+                  <value.IconComponent className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <h3 className="text-2xl font-montserrat font-bold text-lawfirm-dark-blue mb-4">
                   {value.title}
@@ -310,11 +323,7 @@ export function About() {
                 className="bg-white p-6 rounded-lg shadow-lg text-center"
               >
                 <div className="w-12 h-12 mx-auto mb-4">
-                  <img
-                    src={diff.icon}
-                    alt={`${diff.title} icon`}
-                    className="w-full h-full"
-                  />
+                  <diff.IconComponent className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <h3 className="text-xl font-montserrat font-bold text-lawfirm-gold mb-3">
                   {diff.title}
@@ -411,11 +420,7 @@ export function About() {
                 >
                   {/* Timeline marker */}
                   <div className="absolute left-0 md:left-1/2 md:transform md:-translate-x-1/2 w-8 h-8 bg-lawfirm-gold rounded-full flex items-center justify-center">
-                    <img
-                      src="/assets/icons/timeline/milestone.svg"
-                      alt="Milestone"
-                      className="w-4 h-4"
-                    />
+                    <MilestoneIcon className="w-4 h-4 text-white" />
                   </div>
 
                   {/* Content */}
@@ -473,16 +478,12 @@ export function About() {
           </div>
 
           <div className="flex flex-wrap justify-center items-center gap-8">
-            {accreditations.map((logo, index) => (
+            {accreditations.map((IconComponent, index) => (
               <div
                 key={index}
                 className="w-32 h-16 flex items-center justify-center"
               >
-                <img
-                  src={logo}
-                  alt="Accreditation logo"
-                  className="max-w-full max-h-full filter grayscale hover:grayscale-0 transition-all duration-300"
-                />
+                <IconComponent className="max-w-full max-h-full filter grayscale hover:grayscale-0 transition-all duration-300 text-lawfirm-dark-navy" />
               </div>
             ))}
           </div>
@@ -509,11 +510,7 @@ export function About() {
                 className="bg-lawfirm-light-gray p-8 rounded-lg shadow-lg"
               >
                 <div className="w-8 h-8 mb-4">
-                  <img
-                    src="/assets/icons/ui/quote.svg"
-                    alt="Quote"
-                    className="w-full h-full text-lawfirm-gold"
-                  />
+                  <QuoteIcon className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <p className="text-lawfirm-dark-navy font-roboto mb-6 italic leading-relaxed">
                   "{testimonial.quote}"
