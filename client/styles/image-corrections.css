@@ -1,0 +1,170 @@
+/* Advanced Image Color Correction Utilities */
+
+/* Base image correction for faded/unnatural colors */
+.img-corrected {
+  filter: 
+    contrast(1.15)         /* Enhance contrast for depth */
+    saturate(1.2)          /* Restore natural saturation */
+    brightness(1.05)       /* Brighten slightly */
+    hue-rotate(2deg)       /* Minor hue adjustment for warmth */
+    sepia(0.05)            /* Subtle warmth for realism */
+    opacity(0.98);         /* Slight transparency for blend */
+}
+
+/* Hero section image corrections - Professional and impactful */
+.img-hero-corrected {
+  filter: 
+    contrast(1.25)         /* Strong contrast for drama */
+    saturate(1.3)          /* Rich colors for impact */
+    brightness(1.08)       /* Bright and inviting */
+    hue-rotate(3deg)       /* Warm professional tone */
+    sepia(0.08)            /* Professional warmth */
+    blur(0px)              /* Ensure sharpness */
+    opacity(0.95);         /* Slight blend with overlays */
+}
+
+/* Team member photo corrections - Natural skin tones */
+.img-team-corrected {
+  filter: 
+    contrast(1.12)         /* Gentle contrast for natural look */
+    saturate(1.15)         /* Natural skin saturation */
+    brightness(1.06)       /* Flattering lighting */
+    hue-rotate(1deg)       /* Natural skin tone adjustment */
+    sepia(0.03)            /* Minimal warmth for realism */
+    blur(0px)              /* Sharp professional portraits */
+    opacity(0.99);
+}
+
+/* Testimonial and content image corrections */
+.img-content-corrected {
+  filter: 
+    contrast(1.18)         /* Good contrast for readability */
+    saturate(1.25)         /* Vibrant but not oversaturated */
+    brightness(1.04)       /* Clear and visible */
+    hue-rotate(2deg)       /* Slight warmth */
+    sepia(0.04)            /* Subtle warmth */
+    blur(0px)              /* Maintain detail */
+    opacity(0.98);
+}
+
+/* Office and environment photo corrections */
+.img-office-corrected {
+  filter: 
+    contrast(1.2)          /* Professional environment clarity */
+    saturate(1.22)         /* Rich environmental colors */
+    brightness(1.07)       /* Well-lit professional space */
+    hue-rotate(1deg)       /* Neutral professional tone */
+    sepia(0.02)            /* Minimal warmth */
+    blur(0px)              /* Sharp architectural details */
+    opacity(0.97);
+}
+
+/* Background image corrections - Supporting role */
+.img-background-corrected {
+  filter: 
+    contrast(1.1)          /* Subtle contrast to not compete */
+    saturate(1.1)          /* Muted but not dull */
+    brightness(1.02)       /* Slightly bright for text overlay */
+    hue-rotate(0deg)       /* Neutral background */
+    sepia(0.01)            /* Almost no warmth */
+    blur(0.5px)            /* Very slight blur for text readability */
+    opacity(0.85);         /* Allow text overlay to dominate */
+}
+
+/* Enhanced corrections for severely faded images */
+.img-enhanced-corrected {
+  filter: 
+    contrast(1.35)         /* Strong contrast restoration */
+    saturate(1.4)          /* Significant color restoration */
+    brightness(1.12)       /* Bright and vibrant */
+    hue-rotate(4deg)       /* Noticeable warmth restoration */
+    sepia(0.1)             /* Visible warmth for life */
+    blur(0px)              /* Maintain sharpness */
+    opacity(0.96);
+}
+
+/* Hover effects for interactive images */
+.img-corrected:hover,
+.img-team-corrected:hover {
+  filter: 
+    contrast(1.2)          /* Slightly enhanced on hover */
+    saturate(1.25)         /* More vibrant on interaction */
+    brightness(1.08)       /* Brighter on hover */
+    hue-rotate(2deg)       /* Consistent warmth */
+    sepia(0.06)            /* Increased warmth on hover */
+    blur(0px)              /* Sharp on interaction */
+    opacity(1);            /* Full opacity on hover */
+  transition: filter 0.3s ease-in-out;
+}
+
+/* Print media corrections */
+@media print {
+  .img-corrected,
+  .img-hero-corrected,
+  .img-team-corrected,
+  .img-content-corrected,
+  .img-office-corrected,
+  .img-background-corrected,
+  .img-enhanced-corrected {
+    filter: 
+      contrast(1.3)        /* High contrast for print */
+      saturate(0.9)        /* Reduced saturation for print */
+      brightness(1.1)      /* Bright for print quality */
+      hue-rotate(0deg)     /* Neutral for print */
+      sepia(0)             /* No warmth for print */
+      blur(0px)            /* Sharp for print */
+      opacity(1);          /* Full opacity for print */
+  }
+}
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+  .img-corrected,
+  .img-hero-corrected,
+  .img-team-corrected,
+  .img-content-corrected,
+  .img-office-corrected {
+    filter: 
+      contrast(1.1)        /* Slightly reduced for mobile screens */
+      saturate(1.15)       /* Conservative saturation for mobile */
+      brightness(1.06)     /* Good visibility on mobile */
+      hue-rotate(1deg)     /* Minimal hue shift */
+      sepia(0.03)          /* Light warmth */
+      blur(0px)            /* Maintain sharpness */
+      opacity(0.98);
+  }
+}
+
+/* Smooth transitions for all corrected images */
+.img-corrected,
+.img-hero-corrected,
+.img-team-corrected,
+.img-content-corrected,
+.img-office-corrected,
+.img-background-corrected,
+.img-enhanced-corrected {
+  transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* Additional correction for specific color issues */
+.img-warm-corrected {
+  filter: 
+    contrast(1.15)
+    saturate(1.2)
+    brightness(1.05)
+    hue-rotate(5deg)       /* More warmth for cold images */
+    sepia(0.12)            /* Significant warmth */
+    blur(0px)
+    opacity(0.98);
+}
+
+.img-cool-corrected {
+  filter: 
+    contrast(1.18)
+    saturate(1.22)
+    brightness(1.04)
+    hue-rotate(-2deg)      /* Cool correction for overly warm images */
+    sepia(0.02)            /* Minimal warmth */
+    blur(0px)
+    opacity(0.98);
+}
