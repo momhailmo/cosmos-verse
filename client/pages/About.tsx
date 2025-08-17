@@ -390,8 +390,7 @@ export function About() {
 
       {/* Timeline */}
       <section
-        className="bg-lawfirm-light-gray py-20"
-        className="img-background-corrected"
+        className="bg-lawfirm-light-gray py-20 img-background-corrected"
         style={{
           backgroundImage: "url('/assets/images/timeline-bg.jpg')",
           backgroundSize: "cover",
