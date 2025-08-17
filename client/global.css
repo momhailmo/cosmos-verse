@@ -4,6 +4,9 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Import advanced image color correction utilities */
+@import url("./styles/image-corrections.css");
+
 @layer base {
   /**
    * Tailwind CSS theme
