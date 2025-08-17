@@ -6,32 +6,43 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import {
+  AllQuestionsIcon,
+  ProcessIcon,
+  BillingIcon,
+  PrivacyIcon,
+  CalendarIcon,
+  SearchIcon,
+  PhoneIcon,
+  EmailIcon,
+  LocationIcon,
+} from "@/components/Icons";
 
 export function FAQ() {
   const [searchTerm, setSearchTerm] = useState("");
   const [activeCategory, setActiveCategory] = useState("all");
 
   const categories = [
-    { id: "all", name: "All Questions", icon: "/assets/icons/faq/all.svg" },
+    { id: "all", name: "All Questions", IconComponent: AllQuestionsIcon },
     {
       id: "process",
       name: "Consultations & Procedures",
-      icon: "/assets/icons/faq/process.svg",
+      IconComponent: ProcessIcon,
     },
     {
       id: "billing",
       name: "Fees & Billing",
-      icon: "/assets/icons/faq/billing.svg",
+      IconComponent: BillingIcon,
     },
     {
       id: "privacy",
       name: "Privacy & Confidentiality",
-      icon: "/assets/icons/faq/privacy.svg",
+      IconComponent: PrivacyIcon,
     },
     {
       id: "timeline",
       name: "Scheduling & Timelines",
-      icon: "/assets/icons/faq/calendar.svg",
+      IconComponent: CalendarIcon,
     },
   ];
 
@@ -180,11 +191,7 @@ export function FAQ() {
           <div className="max-w-2xl mx-auto">
             <div className="relative">
               <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                <img
-                  src="/assets/icons/ui/search.svg"
-                  alt="Search"
-                  className="h-5 w-5 text-lawfirm-dark-navy"
-                />
+                <SearchIcon className="h-5 w-5 text-lawfirm-dark-navy" />
               </div>
               <input
                 type="text"
@@ -212,11 +219,7 @@ export function FAQ() {
                     : "bg-lawfirm-light-gray text-lawfirm-dark-navy hover:bg-lawfirm-gold hover:text-white"
                 }`}
               >
-                <img
-                  src={category.icon}
-                  alt={`${category.name} icon`}
-                  className="w-5 h-5"
-                />
+                <category.IconComponent className="w-5 h-5" />
                 <span className="hidden sm:inline">{category.name}</span>
               </button>
             ))}
@@ -285,11 +288,7 @@ export function FAQ() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
               <div className="text-center">
                 <div className="w-12 h-12 mx-auto mb-4">
-                  <img
-                    src="/assets/icons/contact/phone.svg"
-                    alt="Phone"
-                    className="w-full h-full"
-                  />
+                  <PhoneIcon className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <h3 className="font-montserrat font-bold text-lawfirm-dark-blue mb-2">
                   Call Us
@@ -301,11 +300,7 @@ export function FAQ() {
 
               <div className="text-center">
                 <div className="w-12 h-12 mx-auto mb-4">
-                  <img
-                    src="/assets/icons/contact/email.svg"
-                    alt="Email"
-                    className="w-full h-full"
-                  />
+                  <EmailIcon className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <h3 className="font-montserrat font-bold text-lawfirm-dark-blue mb-2">
                   Email Us
@@ -317,11 +312,7 @@ export function FAQ() {
 
               <div className="text-center">
                 <div className="w-12 h-12 mx-auto mb-4">
-                  <img
-                    src="/assets/icons/contact/location.svg"
-                    alt="Location"
-                    className="w-full h-full"
-                  />
+                  <LocationIcon className="w-full h-full text-lawfirm-gold" />
                 </div>
                 <h3 className="font-montserrat font-bold text-lawfirm-dark-blue mb-2">
                   Visit Us
