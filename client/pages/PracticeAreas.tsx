@@ -101,7 +101,7 @@ export function PracticeAreas() {
               <img
                 src="/assets/images/practice-banner.jpg"
                 alt="Legal practice areas"
-                className="w-full max-w-lg rounded-lg shadow-lg"
+                className="w-full max-w-lg rounded-lg shadow-lg img-hero-corrected"
               />
             </div>
           </div>

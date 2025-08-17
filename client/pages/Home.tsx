@@ -1,7 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import {
-  getIconByPath,
   CriminalLawIcon,
   BusinessLawIcon,
   FamilyLawIcon,
@@ -171,7 +170,7 @@ export function Home() {
     <div className="min-h-screen bg-lawfirm-dark-blue">
       {/* Enhanced Hero Section with Parallax Effect */}
       <section
-        className="relative min-h-screen flex items-center bg-cover bg-center bg-no-repeat bg-fixed"
+        className="relative min-h-screen flex items-center bg-cover bg-center bg-no-repeat bg-fixed img-background-corrected"
         style={{
           backgroundImage:
             "linear-gradient(135deg, rgba(0, 3, 73, 0.9) 0%, rgba(12, 27, 99, 0.8) 50%, rgba(0, 3, 73, 0.9) 100%), url('/assets/images/hero-background.jpg')",
@@ -301,11 +300,7 @@ export function Home() {
                   <img
                     src="/assets/images/lawyer-team.jpg"
                     alt="Our professional legal team"
-                    className="w-full rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-500 filter contrast-110"
-                    style={{
-                      filter:
-                        "sepia(5%) saturate(110%) hue-rotate(200deg) brightness(1.05)",
-                    }}
+                    className="w-full rounded-2xl shadow-2xl group-hover:shadow-3xl transition-all duration-500 img-hero-corrected"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-lawfirm-gold/20 to-transparent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
@@ -583,11 +578,7 @@ export function Home() {
                     <img
                       src={testimonials[currentTestimonial].image}
                       alt={testimonials[currentTestimonial].name}
-                      className="w-20 h-20 rounded-full object-cover border-4 border-white shadow-lg"
-                      style={{
-                        filter:
-                          "sepia(5%) saturate(110%) hue-rotate(200deg) brightness(1.05)",
-                      }}
+                      className="w-20 h-20 rounded-full object-cover border-4 border-white shadow-lg img-team-corrected"
                     />
                     <div className="absolute -top-1 -right-1 w-6 h-6 bg-lawfirm-gold rounded-full flex items-center justify-center">
                       <svg
@@ -943,7 +934,7 @@ export function Home() {
       </section>
 
       {/* Custom CSS for animations */}
-      <style jsx>{`
+      <style>{`
         @keyframes fade-in-up {
           from {
             opacity: 0;

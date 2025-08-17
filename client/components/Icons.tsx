@@ -785,32 +785,3 @@ export const IconMap = {
   "legal-excellence": LegalExcellenceIcon,
   chambers: ChambersIcon,
 };
-
-// Helper function to get icon by path
-export const getIconByPath = (iconPath: string, className?: string) => {
-  const iconName = iconPath.split("/").pop()?.replace(".svg", "") || "";
-  const IconComponent = IconMap[iconName as keyof typeof IconMap];
-
-  if (IconComponent) {
-    return <IconComponent className={className} />;
-  }
-
-  // Fallback for unknown icons
-  return (
-    <svg
-      className={className || "w-6 h-6"}
-      viewBox="0 0 24 24"
-      stroke="currentColor"
-      fill="none"
-      strokeWidth="1.6"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <title>Icon</title>
-      <desc>Placeholder icon</desc>
-      <circle cx="12" cy="12" r="10" />
-      <path d="M8 12h8" />
-      <path d="M12 8v8" />
-    </svg>
-  );
-};
