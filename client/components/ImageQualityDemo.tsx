@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 interface ImageComparisonProps {
   src: string;
@@ -7,11 +7,11 @@ interface ImageComparisonProps {
   title: string;
 }
 
-const ImageComparison: React.FC<ImageComparisonProps> = ({ 
-  src, 
-  alt, 
-  correctionClass, 
-  title 
+const ImageComparison: React.FC<ImageComparisonProps> = ({
+  src,
+  alt,
+  correctionClass,
+  title,
 }) => {
   const [showCorrected, setShowCorrected] = useState(true);
 
@@ -22,16 +22,18 @@ const ImageComparison: React.FC<ImageComparisonProps> = ({
           src={src}
           alt={alt}
           className={`w-full h-64 object-cover transition-all duration-500 ${
-            showCorrected ? correctionClass : ''
+            showCorrected ? correctionClass : ""
           }`}
         />
         <div className="absolute top-4 left-4">
-          <span className={`px-3 py-1 rounded-full text-sm font-medium ${
-            showCorrected 
-              ? 'bg-green-500 text-white' 
-              : 'bg-red-500 text-white'
-          }`}>
-            {showCorrected ? 'Enhanced' : 'Original'}
+          <span
+            className={`px-3 py-1 rounded-full text-sm font-medium ${
+              showCorrected
+                ? "bg-green-500 text-white"
+                : "bg-red-500 text-white"
+            }`}
+          >
+            {showCorrected ? "Enhanced" : "Original"}
           </span>
         </div>
         <div className="absolute bottom-4 right-4">
@@ -46,10 +48,9 @@ const ImageComparison: React.FC<ImageComparisonProps> = ({
       <div className="p-4 bg-white">
         <h3 className="font-semibold text-lawfirm-dark-blue">{title}</h3>
         <p className="text-sm text-gray-600 mt-1">
-          {showCorrected 
-            ? 'Enhanced with advanced color correction' 
-            : 'Original image without enhancement'
-          }
+          {showCorrected
+            ? "Enhanced with advanced color correction"
+            : "Original image without enhancement"}
         </p>
       </div>
     </div>
@@ -62,29 +63,29 @@ export function ImageQualityDemo() {
   // Sample images for demonstration
   const demoImages = [
     {
-      src: '/assets/images/about-hero.jpg',
-      alt: 'Professional legal team',
-      correctionClass: 'img-hero-corrected',
-      title: 'Hero Section Enhancement'
+      src: "/assets/images/about-hero.jpg",
+      alt: "Professional legal team",
+      correctionClass: "img-hero-corrected",
+      title: "Hero Section Enhancement",
     },
     {
-      src: '/assets/images/team-ceo.jpg',
-      alt: 'CEO Portrait',
-      correctionClass: 'img-team-corrected',
-      title: 'Team Portrait Enhancement'
+      src: "/assets/images/team-ceo.jpg",
+      alt: "CEO Portrait",
+      correctionClass: "img-team-corrected",
+      title: "Team Portrait Enhancement",
     },
     {
-      src: '/assets/images/firm-overview.jpg',
-      alt: 'Office Environment',
-      correctionClass: 'img-office-corrected',
-      title: 'Office Environment Enhancement'
+      src: "/assets/images/firm-overview.jpg",
+      alt: "Office Environment",
+      correctionClass: "img-office-corrected",
+      title: "Office Environment Enhancement",
     },
     {
-      src: '/assets/images/faq-hero.jpg',
-      alt: 'Content Image',
-      correctionClass: 'img-content-corrected',
-      title: 'Content Image Enhancement'
-    }
+      src: "/assets/images/faq-hero.jpg",
+      alt: "Content Image",
+      correctionClass: "img-content-corrected",
+      title: "Content Image Enhancement",
+    },
   ];
 
   if (!isVisible) {
@@ -113,7 +114,7 @@ export function ImageQualityDemo() {
               ×
             </button>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {demoImages.map((image, index) => (
               <ImageComparison
