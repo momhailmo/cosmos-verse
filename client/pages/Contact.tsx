@@ -137,7 +137,7 @@ export function Contact() {
 
       {/* Intro Header Section */}
       <section
-        className="relative py-20 bg-cover bg-center bg-no-repeat"
+        className="relative py-20 bg-cover bg-center bg-no-repeat img-background-corrected"
         style={{
           backgroundImage:
             "linear-gradient(rgba(0, 3, 73, 0.8), rgba(0, 3, 73, 0.8)), url('/assets/images/contact-hero.jpg')",
@@ -418,7 +418,7 @@ export function Contact() {
                 <img
                   src="/assets/images/office-map.jpg"
                   alt="Office location map"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover img-office-corrected"
                 />
                 <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
                   <div className="text-center text-white">
