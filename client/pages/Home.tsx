@@ -578,11 +578,7 @@ export function Home() {
                     <img
                       src={testimonials[currentTestimonial].image}
                       alt={testimonials[currentTestimonial].name}
-                      className="w-20 h-20 rounded-full object-cover border-4 border-white shadow-lg"
-                      style={{
-                        filter:
-                          "sepia(5%) saturate(110%) hue-rotate(200deg) brightness(1.05)",
-                      }}
+                      className="w-20 h-20 rounded-full object-cover border-4 border-white shadow-lg img-team-corrected"
                     />
                     <div className="absolute -top-1 -right-1 w-6 h-6 bg-lawfirm-gold rounded-full flex items-center justify-center">
                       <svg
